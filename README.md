@@ -75,6 +75,4 @@ Notes
 
 Acknowledgements
 - This project was created for Poalab — the maker lab of Instituto Federal do Rio Grande do Sul.
-- Parts of the repository and an in-progress build were used as inspiration for the implementation.
-
-If you want, I can also add a quick `README` badge, run scripts, or create a `dev` script that starts backend and frontend together.
+- The build-in-progress project by ttseng was used as inspiration for the implementation.
